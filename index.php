@@ -16,7 +16,7 @@
     <div id="slideshow">
       <div style="background-image: url('img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-01.jpg');">
         <a class="gotoproject" href="projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg">
-          <h1 class="title" >Neubau «Zuhause»</h1>
+          <h1 class="title" >Neubau «Zuhausen»</h1>
         </a>
       </div>
       <div style="background-image: url('img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-01.jpg');">

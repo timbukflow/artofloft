@@ -2,8 +2,8 @@
 <html lang="de">
 <head>
     <meta charset="utf-8">
-    <title>Art of Loft - Projekt - 2 Neubau MFH und 1 Bestand-MFH «Zuhausen» (2025) | Donzhausen TG</title>
-    <meta name="description" content="Projekt Zuhausen in Donzhausen TG (2025): Zwei Neubauten mit 18 individuellen Eigentumswohnungen und ein saniertes Bestandsgebäude. Ländlicher Charme, nachhaltige Architektur und hoher Wohnkomfort.">
+    <title>Art of Loft - Projekt - 3 Neubauten + 1 Abbruch/Neubau mit Tiefgarage Zuhausen (2025) Donzhausen TG</title>
+    <meta name="description" content="3 Neubauten + 1 Abbruch/Neubau mit Tiefgarage Zuhausen (2025) Donzhausen TG Neubau mit 18 individuellen Eigentumswohnungen + 1 Kopfbau Bestand Kompetenzen: Studie, Vorprojekt, Baueingabe Status: Voraussichtlicher Baubeginn ab Frühjahr 2026">
 
     <script type="application/ld+json">
     {
@@ -12,7 +12,7 @@
         {
           "@type": "ApartmentComplex",
           "name": "Neubauprojekt Zuhausen – Donzhausen TG",
-          "description": "Wohnprojekt mit zwei Neubauten und einem erhaltenen Bestands-MFH. Insgesamt 18 individuelle Eigentumswohnungen mit Tiefgarage, Galerie, Sauna und Weinkeller – geplant von Art of Loft in Donzhausen TG.",
+          "description": "3 Neubauten + 1 Abbruch/Neubau mit Tiefgarage Zuhausen (2025) Donzhausen TG Neubau mit 18 individuellen Eigentumswohnungen + 1 Kopfbau Bestand Kompetenzen: Studie, Vorprojekt, Baueingabe Status: Voraussichtlicher Baubeginn ab Frühjahr 2026",
           "url": "https://artofloft.ch/projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg",
           "image": [
             "https://artofloft.ch/img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-01.jpg",
@@ -65,8 +65,8 @@
     <section class="projektcontainer">
       
       <div class="description">
-        <h1>2 Neubau MFH & 1 Bestand-MFH «Zuhausen» (2025) | Donzhausen TG<span>Neubau mit 18 individuellen Eigentumswohnungen</span></h1>
-        <h2>Kompetenzen: Studie, Vorprojekt<span>Status: Voraussichtlicher Baubeginn ab Frühjahr 2026</span></h2>
+        <h1>3 Neubauten + 1 Abbruch/Neubau mit Tiefgarage "Zuhausen" (2025) Donzhausen TG<span>Neubau mit 18 individuellen Eigentumswohnungen + 1 Kopfbau Bestand</span></h1>
+        <h2>Kompetenzen: Studie, Vorprojekt, Baueingabe<span>Status: Voraussichtlicher Baubeginn ab Frühjahr 2026</span></h2>
       </div>
 
       <figure class="projektstartimg">
@@ -80,7 +80,10 @@
       </figure>
 
       <div class="description ppp">
-        <p>Donzhausen ist ein idyllischer Rückzugsort fernab des städtischen Trubels, der Naturverbundenheit und modernen Wohnkomfort vereint. In einem ruhigen Teil von Sulgen entsteht an der Leimbacherstraße ein neues Wohnprojekt mit besonderem Charakter. Dabei bleibt ein Teil des denkmalgeschützten Bestands erhalten, um das historische Erbe zu bewahren. Die Architektur fügt sich harmonisch in die ländliche Umgebung ein, mit Holzfassaden und durchdachten Elementen für Privatsphäre und Licht. Auf rund 3.000 m² entstehen zwei moderne Mehrfamilienhäuser, deren Planung den dörflichen Charakter respektiert. Der Zugang erfolgt über eine Tiefgarage mit Parkplätzen und Abstellräumen. Die Wohnungen bieten 4,5 bis 5,5 Zimmer, teilweise mit Aufzugzugang, Sauna, Weinkeller oder Galerie. So entsteht stilvoller Wohnraum für unterschiedliche Bedürfnisse.
+        <p>Mit dem Projekt «Zuhausen» entsteht an der Leimbacherstraße in Donzhausen eine Überbauung, die die Ruhe des ländlichen Umfelds mit einer zeitgemässen Architektur verbindet. Der Projektname steht für die zentrale Idee: Wohnraum zu schaffen, in dem man sich wirklich zuhause fühlen kann. <br><br>
+        Der bestehende historische Kopfbau bleibt erhalten und bildet den charakteristischen Auftakt der Anlage. Auf einer Fläche von rund 3.000 m² entstehen dahinter drei neue Mehrfamilienhäuser. Holzfassaden und sorgfältig platzierte Fassadenelemente sorgen für eine harmonische Einbindung und schaffen gleichzeitig gute Lichtverhältnisse und Privatsphäre.<br><br>
+        Die Gebäude bieten Wohnungen mit 3.5 bis 5.5 Zimmern, teilweise mit direktem Liftzugang, Galeriegeschossen und eigenen Weinkellern. Eine unterirdische Tiefgarage ergänzt das Angebot mit Parkplätzen sowie Keller-, Abstell- und Hobbyräumen.<br><br>
+        Die Gestaltung der Aussenräume verbindet den Bestand und die Neubauten zu einem stimmigen Gesamtensemble. Alle Zugänge sind hindernisfrei ausgeführt. Die angrenzende, etwa 700 m² grosse Landschaftsschutzzone bleibt in ihrem natürlichen Zustand erhalten und bietet den Bewohnerinnen und Bewohnern eine geschützte Grünfläche als Spielbereich, Rückzugsort oder Begegnungsraum.
         </p>
       </div>
 
@@ -90,7 +93,7 @@
           <source srcset="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-04.webp" type="image/webp">
           <img 
             src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-04.jpg" 
-            alt="Zwei moderne Holzbauten der Wohnüberbauung Gaiserwald SG mit begrüntem Umfeld, vorgelagertem Velounterstand und gläserner Eingangssituation"
+            alt="Drei moderne Holzbauten der Wohnüberbauung Gaiserwald SG mit begrüntem Umfeld, vorgelagertem Velounterstand und gläserner Eingangssituation"
             loading="lazy">
         </picture>
       </figure>
@@ -108,10 +111,20 @@
 
       <figure class="projektimg hightwo marginR">
         <picture>
+          <source srcset="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-05.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-05.jpg" 
+            alt="Frontansicht der Wohnüberbauung Gaiserwald SG mit Photovoltaik auf dem Satteldach und grosszügiger Verglasung in grüner Landschaft"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg fullmiddle">
+        <picture>
           <source srcset="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-03.webp" type="image/webp">
           <img 
             src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-03.jpg" 
-            alt="Frontansicht der Wohnüberbauung Gaiserwald SG mit Photovoltaik auf dem Satteldach und grosszügiger Verglasung in grüner Landschaft"
+            alt="Drei moderne Holzbauten der Wohnüberbauung Gaiserwald SG mit begrüntem Umfeld, vorgelagertem Velounterstand und gläserner Eingangssituation"
             loading="lazy">
         </picture>
       </figure>

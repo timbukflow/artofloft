@@ -4,8 +4,8 @@
       <div id="Ap014" class="viewport"></div>
       <img 
         src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-01.jpg" 
-        alt="Visualisierung der Wohnüberbauung Gaiserwald SG – zwei moderne Holzbauten mit Satteldach, grosszügigen Balkonen und begrüntem Innenhof">
-      <p>2 Neubau MFH & 1 Bestand-MFH «Zuhausen» (2025) | Donzhausen TG<span>Neubau mit 18 individuellen Eigentumswohnungen</span></p>
+        alt="Visualisierung der Wohnüberbauung Gaiserwald SG – drei moderne Holzbauten mit Satteldach, grosszügigen Balkonen und begrüntem Innenhof">
+      <p>3 Neubauten + 1 Abbruch/Neubau mit Tiefgarage "Zuhausen" (2025) Donzhausen TG<span>Neubau mit 18 individuellen Eigentumswohnungen + 1 Kopfbau Bestand</span></p>
     </a>
   </article>
   <article id="object-Ap013" class="npcontainer">

@@ -19,14 +19,24 @@
           <h1 class="title" >Neubau «Zuhausen»</h1>
         </a>
       </div>
-      <div style="background-image: url('img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-01.jpg');">
+      <div style="background-image: url('img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-01-neu.jpg');">
         <a class="gotoproject" href="projekt-umbau-neubau-efh-wasserauen-ai">
           <h1 class="title" >Umbau «en Öserige»</h1>
+        </a>
+      </div>
+      <div style="background-image: url('img/art-of-loft-projekt-neubau-mehrfamilienhaus-buehrer-disentis-gr-01.jpg');">
+        <a class="gotoproject" href="projekt-neubau-mehrfamilienhaus-buehrer-disentis-gr">
+          <h1 class="title" >Neubau MFH Bührer</h1>
         </a>
       </div>
       <div style="background-image: url('img/art-of-loft-projekt-penthouse-eigentumswohnungen-sailview-rorschacherberg-sg-01.jpg');">
         <a class="gotoproject" href="projekt-penthouse-eigentumswohnungen-sailview-rorschacherberg-sg">
           <h1 class="title" >Penthouse Sailview</h1>
+        </a>
+      </div>
+      <div style="background-image: url('img/art-of-loft-projekt-wohnhaus-geschaeftshaus-polygon-bottighofen-thurgau-01.jpg');">
+        <a class="gotoproject" href="projekt-wohnhaus-geschaeftshaus-polygon-bottighofen-thurgau">
+          <h1 class="title" >Wohn- und Gewerbehaus Polygon</h1>
         </a>
       </div>
       <div style="background-image: url('img/art-of-loft-projekt-ueberbauung-shield-shelter-amriswil-thurgau-01.jpg');">

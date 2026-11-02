@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - Umbau Maiensäss Berther - Segnas Disentis Graubuenden</title>
-    <meta name="description" content="Art of Loft - Projekt - Umbau Maiensäss Berther - Segnas Disentis Graubuenden">
+    <meta name="description" content="Umbau eines alten Familien-Maiensässes in Segnas-Disentis GR (2017). Baueingabe, Ausführungsplanung und Projektmanagement durch Art of Loft. Realisiert.">
     <?php include 'head.php'; ?>
 </head>
 <body>

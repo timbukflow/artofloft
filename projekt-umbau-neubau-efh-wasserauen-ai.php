@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - Umbau-Neubau EFH «en Öserige» (2024) | Wasserauen AI</title>
-    <meta name="description" content="Umbau-Neubau EFH «en Öserige» in Wasserauen AI: Art of Loft verwandelt ein bestehendes Einfamilienhaus in ein zeitgemässes Wohnkonzept mit Blick auf den Alpstein, natürlichen Materialien und hochwertigem Interior Design.">
+    <meta name="description" content="Umbau-Neubau EFH «en Öserige» in Wasserauen AI: zeitgemässes Wohnkonzept mit Blick auf den Alpstein, natürlichen Materialien und hochwertigem Interior Design.">
 
     <script type="application/ld+json">
     {
@@ -12,9 +12,10 @@
         {
           "@type": "SingleFamilyResidence",
           "name": "EFH «en Öserige» – Umbau und Neubau",
-          "description": "Umbau eines bestehenden Einfamilienhauses in Wasserauen AI durch Art of Loft. Zeitgemässes Raumkonzept mit natürlichen Materialien, modernen Wohnlösungen, Lichtkonzepten und Ausblick in die Appenzeller Berglandschaft.",
+          "description": "Umbau-Neubau EFH «en Öserige» in Wasserauen AI: zeitgemässes Wohnkonzept mit Blick auf den Alpstein, natürlichen Materialien und hochwertigem Interior Design.",
           "url": "https://artofloft.ch/projekt-umbau-neubau-efh-wasserauen-ai",
           "image": [
+            "https://artofloft.ch/img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-01-neu.jpg",
             "https://artofloft.ch/img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-01.jpg",
             "https://artofloft.ch/img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-05.jpg"
           ],
@@ -66,10 +67,51 @@
       
       <div class="description">
         <h1>Umbau-Neubau EFH «en Öserige» (2024) | Wasserauen AI<span>Umbau-Neubau eines individuellen Einfamilienhauses</span></h1>
-        <h2>Kompetenzen: Studie, Baueingabe, Ausführungsplanung, Projektmanagement<span>Status: Voraussichtlicher Baubeginn ab Frühjahr 2026</span></h2>
+        <h2>Kompetenzen: Studie, Baueingabe, Ausführungsplanung, Projektmanagement<span>Status: Baubeginn ausstehend</span></h2>
+        <h2><a class="link" target="_blank" href="https://en-oeserige.ch/">&rarr; en Öserige – alpines Refugium mit Stil und Geschichte</a></h2>
       </div>
 
       <figure class="projektstartimg">
+        <picture>
+          <source srcset="img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-01-neu.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-01-neu.jpg" 
+            alt="Umbau-Neubau EFH «en Öserige» in Wasserauen AI – historisches Appenzellerhaus mit neuem Anbau in vertikaler Holzschalung, Balkonen und Garage vor der Alpstein-Kulisse"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg fullmiddle">
+        <picture>
+          <source srcset="img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-04-neu.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-04-neu.jpg" 
+            alt="Gesamtansicht «en Öserige», Wasserauen AI – Appenzellerhaus und Holzanbau mit Sitzplätzen, Feuerstelle und Gartenterrasse im Tal vor dem Alpstein"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg fullmiddle">
+        <picture>
+          <source srcset="img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-02-neu.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-02-neu.jpg" 
+            alt="Rückseite des Appenzellerhauses «en Öserige» mit Holzschindelfassade, grünen Fensterläden, Sonnenterrasse und Hot Tub – Wasserauen AI"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg fullmiddle">
+        <picture>
+          <source srcset="img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-03-neu.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-03-neu.jpg" 
+            alt="Giebelseite des Holzanbaus «en Öserige», Wasserauen AI – Lattenfassade, überdachte Balkone und Terrasse mit Blick ins Appenzellerland"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg fullmiddle">
         <picture>
           <source srcset="img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-01.webp" type="image/webp">
           <img 

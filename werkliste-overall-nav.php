@@ -3,7 +3,7 @@
     <h3 class="accTitle">2025</h3>
     <div class="accList">
       <p>Studie mit 5 individuellen Mietwohnungen «Nachtlicht», Steinach SG, Wohnungsbau <span>Studie</span></p>
-      <p class="werkimglink"><a href="projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg">2 Neubau-MFH &amp; 1 Bestand-MFH «Zuhause», Donzhausen TG, Wohnungsbau (12 STWEG) <span>Baueingabe Q3 2025</span></a></p>
+      <p class="werkimglink"><a href="projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg">3 Neubauten + 1 Abbruch/Neubau mit Tiefgarage „Zuhausen“ Donzhausen TG, Neubau mit 18 individuellen Eigentumswohnungen + 1 Kopfbau Bestand <span>Voraussichtlicher Baubeginn ab Frühjahr 2027</span></a></p>
       <p class="werkimglink">Umgebungsgestaltung EFH, Heiden AR, Wohnungsbau <span>Studie</span></p>
       <div class="werkimg"><img src="img/werklist-umgebungsgestaltung-efh-heiden-ar-wohnungsbau.jpg" alt="werklist-umgebungsgestaltung-efh-heiden-ar-wohnungsbau.jpg"></div>
     </div>
@@ -11,28 +11,28 @@
     <div class="accList">
       <p>Studie Doppeleinfamilienhaus, Flawil SG, Wohnungsbau <span>Studie</span></p>
       <p class="werkimglink"><a href="projekt-penthouse-eigentumswohnungen-sailview-rorschacherberg-sg">Penthouse und Zwei Eigentumswohnungen «Sailview», Rorschacherberg SG, Wohnungsbau <span>Baubeginn Vakant</span></a></p>
-      <p class="werkimglink"><a href="projekt-umbau-neubau-efh-wasserauen-ai">Umbau EFH Wasserauen, Wasserauen AI, Wohnungsbau <span>Voraussichtlicher Baubeginn ab Frühjahr 2026</span></a></p>
+      <p class="werkimglink"><a href="projekt-umbau-neubau-efh-wasserauen-ai">Umbau-Neubau EFH «en Öserige», Wasserauen AI, Wohnungsbau <span>Baubeginn ausstehend</span></a></p>
       <p>Umbau EFH, Linthal GL, Wohnungsbau <span>Realisiert 2024</span></p>
       <p class="werkimglink">MFH mit 4 individuellen Eigentumswohnungen «Lookthrough», Amriswil TG, Wohnungsbau (4 STWEG) <span>Studie</span></p>
       <div class="werkimg"><img src="img/werklist-mfh-individuellen-eigentumswohnungen-lookthrough.jpg" alt="werklist-mfh-individuellen-eigentumswohnungen-lookthrough"></div>
       <p class="werkimglink"><a href="studie-neubau-einfamilienhaus-schaffhausen-sh">Studie EFH «Habitat», Schaffhausen SH, Wohnungsbau <span>Studie</span></a></p>
       <p class="werkimglink">Neubau MFH Rorschacherberg, Rorschacherberg SG, Wohnungsbau <span>Studie</span></p>
       <div class="werkimg"><img src="img/werklist-neubau-mfh-rorschacherberg-sg.jpg" alt="werklist-neubau-mfh-rorschacherberg-sg"></div>
-      <p>Neubau MFH mit 2 Individuellen Eigentumswohnungen Disentis, Disentis/Mustér GR, Wohnungsbau (2 STWEG) <span>Voraussichtlicher Baubeginn ab Sommer 2025</span></p>
+      <p class="werkimglink"><a href="projekt-neubau-mehrfamilienhaus-buehrer-disentis-gr">Neubau MFH Bührer mit 2 individuellen Eigentumswohnungen, Disentis/Mustér GR, Wohnungsbau (2 STWEG) <span>In Ausführung</span></a></p>
       <p class="werkimglink"><a href="studie-neubau-eigentumswohnungen-appenzell-ai">Studienwettbewerb MFH Zielstrasse 7, Appenzell AI, Wohnungsbau <span>Studienwettbewerb (2.Rang)</span></a></p>
       <p>Umbaustudie EFH Flawil, Flawil SG, Wohnungsbau <span>Studie</span></p>
     </div>
     <h3 class="accTitle">2023</h3>
     <div class="accList">
       <p>Neubau MFH mit 3 individuellen Eigentumswohnungen «Goodie», Rorschacherberg SG, Wohnungsbau (3 STWEG) <span>Baubewilligungsverfahren</span></p>
-      <p>Neubau DEFH Bichwil, Bichwil SG, Wohnungsbau <span>In Realisierung</span></p>
+      <p>Neubau DEFH Bichwil, Bichwil SG, Wohnungsbau <span>Realisiert</span></p>
       <p>Neubau MFH «Acletta», Disentis/Mustér GR, Wohnungsbau (3 STWEG) <span>In Realisierung</span></p>
     </div>
     <h3 class="accTitle">2022</h3>
     <div class="accList">
       <p>Umbau WHG.-EG Lhotka 8 - 9,	Kremze CZ,	Wohnungsbau	<span>Studie / Ausführungsplanung</span> </p>
       <p class="werkimglink"><a href="projekt-mehrfamilienhaus-arrivar-segnas-disentis-graubuenden">Neubau MFH "Arrivar",	Segnas-Disentis GR,	Wohnungsbau (4 STWEG)	<span>Bewilligt</span> </a></p>
-      <p class="werkimglink"><a href="projekt-ueberbauung-8-oeserigi-weissbad-schwende-appenzell-innerrhoden">Überbauung "8 Öserigi",	Weissbad - Schwende AI,	Wohnungsbau (47 STWEG)	<span>In Realisierung</span> </a></p>
+      <p class="werkimglink"><a href="projekt-ueberbauung-8-oeserigi-weissbad-schwende-appenzell-innerrhoden">Überbauung "8 Öserigi",	Weissbad - Schwende AI,	Wohnungsbau (47 STWEG)	<span>Realisiert</span> </a></p>
     </div>
     <h3 class="accTitle">2021</h3>
     <div class="accList">
@@ -62,7 +62,7 @@
       <p>Umbau MFH Parz. 694 + 123,	Tägerwilen TG,	Wohnungsbau (11 Miete)	<span>Baueingabe</span> </p>
       <p>Neubau MFH mit Gewerbe, 	St.Margrethen SG,	Wohnungsbau (10 Miete) / Gewerbebau	<span>Baueingabe</span> </p>
       <p>Neubau MFH Terminusstrasse 1,	Goldach SG,	Wohnungsbau (10 Miete)	<span>Baueingabe</span> </p>
-      <p class="werkimglink"><a href="projekt-wohnhaus-geschaeftshaus-polygon-bottighofen-thurgau">Wohn- und Gewerbehaus "Polygon",	Bottighofen TG,	Wohnungsbau / Gewerbebau	<span>Baueingabe / Ausführungsplanung</span> </a></p>
+      <p class="werkimglink"><a href="projekt-wohnhaus-geschaeftshaus-polygon-bottighofen-thurgau">Wohn- und Gewerbehaus "Polygon",	Bottighofen TG,	Wohnungsbau / Gewerbebau	<span>Realisiert</span> </a></p>
     </div>
     <h3 class="accTitle">2019</h3>
     <div class="accList">

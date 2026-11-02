@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - Einfamilienhaus mit Flachdach Quer-Cross - Zihlschlacht Thurgau</title>
-    <meta name="description" content="Art of Loft - Projekt - Einfamilienhaus mit Flachdach Quer-Cross - Zihlschlacht Thurgau">
+    <meta name="description" content="Neubau Einfamilienhaus «Quer-Cross» mit Flachdach in Zihlschlacht TG (2015). Studie, Baueingabe, Ausführungsplanung und Projektmanagement durch Art of Loft.">
     <?php include 'head.php'; ?>
 </head>
 <body>

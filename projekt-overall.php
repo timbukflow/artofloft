@@ -1,4 +1,13 @@
 <div class="projektallcontent shuffleprojekt">
+  <article id="object-Ap015" class="npcontainer">
+    <a href="projekt-neubau-mehrfamilienhaus-buehrer-disentis-gr">
+      <div id="Ap015" class="viewport"></div>
+      <img 
+        src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-buehrer-disentis-gr-01.jpg" 
+        alt="Neubau MFH Bührer in Disentis GR – weisser Satteldachbau mit Holzfassade, tiefen Loggien, goldfarbenen Fensterrahmen und Photovoltaik auf dem Dach">
+      <p>Neubau MFH Bührer (2024) | Disentis GR<span>Neubau Mehrfamilienhaus mit 2 individuellen Eigentumswohnungen</span></p>
+    </a>
+  </article>
   <article id="object-Ap014" class="npcontainer">
     <a href="projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg">
       <div id="Ap014" class="viewport"></div>
@@ -12,8 +21,8 @@
     <a href="projekt-umbau-neubau-efh-wasserauen-ai">
       <div id="Ap013" class="viewport"></div>
       <img 
-        src="img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-01.jpg" 
-        alt="Offene Küche mit Esstisch, Designleuchte und Blick auf das Appenzellerland – Interior-Konzept im Projekt EFH «en Öserige», Wasserauen AI">
+        src="img/art-of-loft-projekt-umbau-neubau-efh-wasserauen-ai-01-neu.jpg" 
+        alt="Umbau-Neubau EFH «en Öserige» in Wasserauen AI – historisches Appenzellerhaus mit neuem Anbau in vertikaler Holzschalung, Balkonen und Garage vor der Alpstein-Kulisse">
       <p>Umbau-Neubau EFH «en Öserige» (2024) | Wasserauen AI<span>Umbau-Neubau eines individuellen Einfamilienhauses</span></p>
     </a>
   </article>
@@ -78,8 +87,8 @@
   <article id="object-Ap08" class="npcontainer">
     <a href="projekt-wohnhaus-geschaeftshaus-polygon-bottighofen-thurgau">
       <div id="Ap08" class="viewport"></div>
-      <img src="img/art-of-loft-projekt-wohnhaus-geschaeftshaus-polygon-bottighofen-thurgau-01.jpg" alt="art-of-loft-projekt-wohnhaus-geschaeftshaus-polygon-bottighofen-thurgau-01">
-      <p>Wohn-und Gewerbehaus "Polygon" (2020) | Bottighofen TG <span>Neubau von Eigentumswohnungen-, Gewerbe- und Ausstellflächen</span></p>
+      <img src="img/art-of-loft-projekt-wohnhaus-geschaeftshaus-polygon-bottighofen-thurgau-01.jpg" alt="Wohn- und Gewerbehaus «Polygon» in Bottighofen TG – weisser Neubau mit Rautenfassade und eingeschnittenen Fensterbändern am Kreisel, im Hintergrund der Bodensee">
+      <p>Wohn- und Gewerbehaus "Polygon" (2020) | Bottighofen TG <span>Neubau von Eigentumswohnungen-, Gewerbe- und Ausstellflächen</span></p>
     </a>
   </article>
   <article id="object-Ap09" class="npcontainer">

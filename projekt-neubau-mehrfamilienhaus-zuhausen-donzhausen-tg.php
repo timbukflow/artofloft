@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - 3 Neubauten + 1 Abbruch/Neubau mit Tiefgarage Zuhausen (2025) Donzhausen TG</title>
-    <meta name="description" content="3 Neubauten + 1 Abbruch/Neubau mit Tiefgarage Zuhausen (2025) Donzhausen TG Neubau mit 18 individuellen Eigentumswohnungen + 1 Kopfbau Bestand Kompetenzen: Studie, Vorprojekt, Baueingabe Status: Voraussichtlicher Baubeginn ab Frühjahr 2026">
+    <meta name="description" content="«Zuhausen» in Donzhausen TG: 3 Neubauten in Holzbauweise mit 18 Eigentumswohnungen (3.5–5.5 Zi.), Tiefgarage und erhaltenem Kopfbau. Baubeginn ab 2027.">
 
     <script type="application/ld+json">
     {
@@ -12,7 +12,7 @@
         {
           "@type": "ApartmentComplex",
           "name": "Neubauprojekt Zuhausen – Donzhausen TG",
-          "description": "3 Neubauten + 1 Abbruch/Neubau mit Tiefgarage Zuhausen (2025) Donzhausen TG Neubau mit 18 individuellen Eigentumswohnungen + 1 Kopfbau Bestand Kompetenzen: Studie, Vorprojekt, Baueingabe Status: Voraussichtlicher Baubeginn ab Frühjahr 2026",
+          "description": "«Zuhausen» in Donzhausen TG: 3 Neubauten in Holzbauweise mit 18 Eigentumswohnungen (3.5–5.5 Zi.), Tiefgarage und erhaltenem Kopfbau. Baubeginn ab 2027.",
           "url": "https://artofloft.ch/projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg",
           "image": [
             "https://artofloft.ch/img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-01.jpg",
@@ -66,7 +66,8 @@
       
       <div class="description">
         <h1>3 Neubauten + 1 Abbruch/Neubau mit Tiefgarage "Zuhausen" (2025) Donzhausen TG<span>Neubau mit 18 individuellen Eigentumswohnungen + 1 Kopfbau Bestand</span></h1>
-        <h2>Kompetenzen: Studie, Vorprojekt, Baueingabe<span>Status: Voraussichtlicher Baubeginn ab Frühjahr 2026</span></h2>
+        <h2>Kompetenzen: Studie, Vorprojekt, Baueingabe, Ausführungsplanung<span>Status: Voraussichtlicher Baubeginn ab Frühjahr 2027</span></h2>
+        <h2><a class="link" href="https://zuhausen.ch//">&rarr; Projektwebseite zuhausen.ch</a></h2>
       </div>
 
       <figure class="projektstartimg">
@@ -97,7 +98,6 @@
             loading="lazy">
         </picture>
       </figure>
-
       
       <figure class="projektimg hightwo">
         <picture>
@@ -125,6 +125,86 @@
           <img 
             src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-03.jpg" 
             alt="Drei moderne Holzbauten der Wohnüberbauung Gaiserwald SG mit begrüntem Umfeld, vorgelagertem Velounterstand und gläserner Eingangssituation"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg hightwo">
+        <picture>
+          <source srcset="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-06.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-06.jpg" 
+            alt="Heller Wohnraum mit Ledersofa, Eichenparkett und raumhohen Holzfenstern mit Zugang zum Balkon – Visualisierung Überbauung «Zuhausen», Donzhausen TG"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg hightwo marginR">
+        <picture>
+          <source srcset="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-07.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-07.jpg" 
+            alt="Ruhiges Schlafzimmer mit Polsterbett, beleuchteter Wandnische, Einbauschrank und hohem Holzfenster – Eigentumswohnung «Zuhausen», Donzhausen TG"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg fullmiddle">
+        <picture>
+          <source srcset="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-08.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-08.jpg" 
+            alt="Offener Wohn- und Essbereich mit Galerie unter dem Holzdach, sichtbaren Balken und Küche mit Steinrückwand – Dachwohnung «Zuhausen», Donzhausen TG"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg hightwo">
+        <picture>
+          <source srcset="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-09.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-09.jpg" 
+            alt="Wohnbereich mit Kochinsel aus Naturstein, Essplatz und raumhoher Verglasung zum Balkon – Eigentumswohnung «Zuhausen», Donzhausen TG"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg hightwo marginR">
+        <picture>
+          <source srcset="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-10.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-10.jpg" 
+            alt="Offene Wohnküche mit Natursteintisch, Lounge-Bereich und Balkontür mit Blick ins Grüne – Eigentumswohnung «Zuhausen», Donzhausen TG"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg fullmiddle">
+        <picture>
+          <source srcset="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-11.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-11.jpg" 
+            alt="Galeriegeschoss unter holzverkleidetem Satteldach mit Wellnessbereich, Regendusche und Liegen – Dachwohnung «Zuhausen», Donzhausen TG"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg hightwo">
+        <picture>
+          <source srcset="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-12.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-12.jpg" 
+            alt="Badezimmer mit bodenebener Regendusche, Steinplatten, Holz-Waschtisch und hohem Fenster – Eigentumswohnung «Zuhausen», Donzhausen TG"
+            loading="lazy">
+        </picture>
+      </figure>
+
+      <figure class="projektimg hightwo marginR">
+        <picture>
+          <source srcset="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-13.webp" type="image/webp">
+          <img 
+            src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-13.jpg" 
+            alt="Badezimmer mit dunklen Marmorwänden, bodenebener Dusche, beleuchtetem Rundspiegel und hohem Fenster – Eigentumswohnung «Zuhausen», Donzhausen TG"
             loading="lazy">
         </picture>
       </figure>

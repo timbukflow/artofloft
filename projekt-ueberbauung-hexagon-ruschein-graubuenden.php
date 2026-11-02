@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - Überbauung Hexagon - Ruschein Graubuenden</title>
-    <meta name="description" content="Art of Loft - Projekt - Überbauung Hexagon - Ruschein Graubuenden">
+    <meta name="description" content="Überbauung «Hexagon» in Ruschein GR (2018): 2 Mehrfamilienhäuser mit 5 Erst- und 5 Zweitwohnungen. Von der Studie bis zum Verkauf durch Art of Loft realisiert.">
     <?php include 'head.php'; ?>
 </head>
 <body>

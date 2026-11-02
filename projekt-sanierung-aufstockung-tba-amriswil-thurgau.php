@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - Sanierung und Aufstockung TBA - Amriswil Thurgau</title>
-    <meta name="description" content="Art of Loft - Projekt - Sanierung und Aufstockung TBA - Amriswil Thurgau">
+    <meta name="description" content="Sanierung und Aufstockung des Betriebsgebäudes der Technischen Betriebe Amriswil (2005), Wettbewerb 1. Rang. Baueingabe, Ausführungsplanung und Projektmanagement: Art of Loft.">
     <?php include 'head.php'; ?>
 </head>
 <body>

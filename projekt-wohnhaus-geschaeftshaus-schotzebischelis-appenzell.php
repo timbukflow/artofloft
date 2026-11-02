@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - Wohn- und Geschäftshaus Schotzebischelis - Appenzell Innerrhoden</title>
-    <meta name="description" content="Art of Loft - Projekt - Wohn- und Geschäftshaus Schotzebischelis - Appenzell Innerrhoden">
+    <meta name="description" content="Neubau Wohn- und Geschäftshaus «Schotzebischelis» in Appenzell AI (2009) mit Büros und Attikawohnung, Wettbewerb 1. Rang. Planung und Projektmanagement: Art of Loft.">
     <?php include 'head.php'; ?>
 </head>
 <body>

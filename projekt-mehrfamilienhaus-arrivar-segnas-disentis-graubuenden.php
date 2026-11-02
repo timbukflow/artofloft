@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - Mehrfamilienhaus Arrivar - Segnas Disentis Graubuenden</title>
-    <meta name="description" content="Art of Loft - Projekt - Mehrfamilienhaus Arrivar - Segnas Disentis Graubuenden">
+    <meta name="description" content="Neubau Chalet «Arrivar» mit 4 Eigentumswohnungen in Segnas-Disentis GR. Art of Loft: Studie, Baueingabe, Ausführungsplanung, Projektmanagement und Verkauf.">
     <?php include 'head.php'; ?>
 </head>
 <body>

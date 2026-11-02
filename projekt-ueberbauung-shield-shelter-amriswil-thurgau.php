@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - Überbauung Shield &amp; Shelter - Amriswil Thurgau</title>
-    <meta name="description" content="Art of Loft - Projekt - Überbauung Shield &amp; Shelter - Amriswil Thurgau">
+    <meta name="description" content="Neubau Büro- und Geschäftshaus der Promega AG «Shield &amp; Shelter» in Amriswil TG (2009). Studie, Planung, Projektmanagement und Bauleitung durch Art of Loft.">
     <?php include 'head.php'; ?>
 </head>
 <body>

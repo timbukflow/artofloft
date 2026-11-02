@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - Einfamilienhaus Spitzbueb - Güttingen Thurgau</title>
-    <meta name="description" content="Art of Loft - Projekt - Einfamilienhaus Spitzbueb - Güttingen Thurgau">
+    <meta name="description" content="Neubau Einfamilienhaus «Spitzbueb» mit Giebeldach in Güttingen TG (2014). Studie, Baueingabe, Ausführungsplanung und Projektmanagement durch Art of Loft.">
     <?php include 'head.php'; ?>
 </head>
 <body>

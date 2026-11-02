@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - Neubau Penthouse und Zwei Eigentumswohnungen «Sailview» | Rorschacherberg SG</title>
-    <meta name="description" content="Entdecken Sie das Projekt Sailview von Art of Loft: Zwei exklusive Terrassenwohnungen und ein Einfamilienhaus in Rorschacherberg SG. Moderne Architektur, Wellnessbereiche und atemberaubende Aussicht auf den Bodensee.">
+    <meta name="description" content="«Sailview» am Rorschacherberg SG: Penthouse und Terrassenwohnungen in Hanglage mit Wellnessbereichen und Panoramablick auf den Bodensee. Architektur: Art of Loft.">
 
     <script type="application/ld+json">
     {
@@ -12,7 +12,7 @@
         {
           "@type": "ResidentialBuilding",
           "name": "Penthouse und Eigentumswohnungen Sailview",
-          "description": "Neubauprojekt mit zwei Terrassenwohnungen und einem Einfamilienhaus in Rorschacherberg SG mit Blick auf den Bodensee. Architektonische Klarheit, Wellnessbereiche, Innenhöfe, HomeCinema und moderne Gestaltung.",
+          "description": "«Sailview» am Rorschacherberg SG: Penthouse und Terrassenwohnungen in Hanglage mit Wellnessbereichen und Panoramablick auf den Bodensee. Architektur: Art of Loft.",
           "url": "https://artofloft.ch/projekt-penthouse-eigentumswohnungen-sailview-rorschacherberg-sg",
           "image": [
             "https://artofloft.ch/img/art-of-loft-projekt-penthouse-eigentumswohnungen-sailview-rorschacherberg-sg-01.jpg",

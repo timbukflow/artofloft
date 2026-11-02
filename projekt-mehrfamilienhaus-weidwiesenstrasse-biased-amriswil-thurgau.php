@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - MFH Weidwiesenstrasse Biased - Amriswil Thurgau</title>
-    <meta name="description" content="Art of Loft - Projekt - MFH Weidwiesenstrasse Biased - Amriswil Thurgau">
+    <meta name="description" content="Neubau Mehrfamilienhaus «Biased» an der Weidwiesenstrasse in Amriswil TG mit 6 Eigentumswohnungen (2008). Planung und Projektmanagement durch Art of Loft.">
     <?php include 'head.php'; ?>
 </head>
 <body>

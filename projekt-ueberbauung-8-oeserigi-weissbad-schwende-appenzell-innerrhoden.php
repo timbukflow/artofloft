@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Art of Loft - Projekt - Überbauung 8 Öserigi - Weissbad-Schwende Appenzell Innerrhoden</title>
-    <meta name="description" content="Art of Loft - Projekt - Überbauung 8 Öserigi - Weissbad-Schwende Appenzell Innerrhoden">
+    <meta name="description" content="Überbauung «8 Öserigi» in Weissbad-Schwende AI: 8 Mehrfamilienhäuser mit 47 Eigentumswohnungen. Von der Studie über die Planung bis zum Verkauf durch Art of Loft.">
     <?php include 'head.php'; ?>
 </head>
 <body>
@@ -16,7 +16,7 @@
     <section class="projektcontainer">
       <div class="description">
         <h1>Überbauung "8 Öserigi" (2022) | Weissbad-Schwende AI<span>Neubau von 8 Mehrfamilienhäuser mit 47 Eigentumswohnungen</span></h1>
-        <h2>Kompetenzen: Studie, Baueingabe, Ausführungsplanung, Projektmanagement, Verkauf<span>Status: Baubeginn ab Frühjahr 2022 </span></h2>
+        <h2>Kompetenzen: Studie, Baueingabe, Ausführungsplanung, Projektmanagement, Verkauf<span>Status: Realisiert</span></h2>
         <h2><a class="link" href="https://www.8oeserigi.ch/">&rarr; Projektwebseite 8 Öserigi</a></h2>
       </div>
       <figure class="projektstartimg">

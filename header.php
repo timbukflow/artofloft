@@ -13,6 +13,7 @@
 					<button data-target="#werkliste" type="button" name="werkliste"><div>Werkliste</div></button>
 					<button data-target="#kontakt" type="button" name="kontakt"><div>Kontakt</div></button>
 					<!--<button data-target="#job" type="button" name="job"><div>Job</div></button>-->
+					<?php $socialClass = 'social-nav'; include 'social.php'; ?>
 			</div>
 			<!--container-projekte-->
 			<?php include 'projekt-overall-nav.php'; ?>

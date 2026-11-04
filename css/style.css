@@ -379,6 +379,31 @@ footer {
   display: inline-block;
 }
 
+.social {
+  position: absolute;
+  right: 40px;
+  bottom: 30px;
+  display: flex;
+  gap: 12px;
+}
+
+.social-nav {
+  position: fixed;
+  left: 30px;
+  right: auto;
+  bottom: 30px;
+}
+
+.social a {
+  display: block;
+  line-height: 0;
+  transition: opacity .2s;
+}
+
+.social a:hover {
+  opacity: .6;
+}
+
 .impressum {
   padding-top: 20px;
   cursor: pointer;
@@ -458,6 +483,7 @@ responsive design
 @media only screen and (max-width: 820px) {
   .navcontent { top: 55vh; width: 90%; }
   .navlist { width: 100%; position: absolute; }
+  .social-nav { position: static; padding-top: 30px; }
   .npcontainer { margin-bottom: 75px; }
   .viewport { bottom: 50px; }
   h1,h2, h3, p, a,li { font-size: 15px; }
@@ -482,6 +508,7 @@ responsive design
 @media only screen and (max-width: 500px) {
   .logo { left: 20px; top: 20px; width: 150px; }
   .navicon { right: 20px; }
+  .social { right: 20px; }
   button:hover {opacity: 1;}
 
   /*projekte*/

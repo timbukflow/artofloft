@@ -16,8 +16,7 @@
       <p class="werkimglink">MFH mit 4 individuellen Eigentumswohnungen «Lookthrough», Amriswil TG, Wohnungsbau (4 STWEG) <span>Studie</span></p>
       <div class="werkimg"><img src="img/werklist-mfh-individuellen-eigentumswohnungen-lookthrough.jpg" alt="werklist-mfh-individuellen-eigentumswohnungen-lookthrough"></div>
       <p class="werkimglink"><a href="studie-neubau-einfamilienhaus-schaffhausen-sh">Studie EFH «Habitat», Schaffhausen SH, Wohnungsbau <span>Studie</span></a></p>
-      <p class="werkimglink">Neubau MFH Rorschacherberg, Rorschacherberg SG, Wohnungsbau <span>Studie</span></p>
-      <div class="werkimg"><img src="img/werklist-neubau-mfh-rorschacherberg-sg.jpg" alt="werklist-neubau-mfh-rorschacherberg-sg"></div>
+      <p class="werkimglink"><a href="projekt-neubau-mehrfamilienhaus-casa-del-vino-rorschacherberg-sg">Neubau MFH «Casa del Vino», Rorschacherberg SG, Wohnungsbau <span>Baubeginn ausstehend</span></a></p>
       <p class="werkimglink"><a href="projekt-neubau-mehrfamilienhaus-buehrer-disentis-gr">Neubau MFH Bührer mit 2 individuellen Eigentumswohnungen, Disentis/Mustér GR, Wohnungsbau (2 STWEG) <span>In Ausführung</span></a></p>
       <p class="werkimglink"><a href="studie-neubau-eigentumswohnungen-appenzell-ai">Studienwettbewerb MFH Zielstrasse 7, Appenzell AI, Wohnungsbau <span>Studienwettbewerb (2.Rang)</span></a></p>
       <p>Umbaustudie EFH Flawil, Flawil SG, Wohnungsbau <span>Studie</span></p>

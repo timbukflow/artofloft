@@ -1,4 +1,13 @@
 <div class="navcontent" id="projekte">
+  <article id="object-p016" class="npcontainer">
+    <a href="projekt-neubau-mehrfamilienhaus-casa-del-vino-rorschacherberg-sg">
+      <div id="p016" class="viewport"></div>
+      <img 
+        src="img/art-of-loft-projekt-neubau-mehrfamilienhaus-casa-del-vino-rorschacherberg-sg-01.jpg" 
+        alt="Neubau MFH «Casa del Vino» in Rorschacherberg SG – Wohnensemble in Hanglage mit hellen mineralischen Fassaden, grosszügigen Verglasungen und Terrassen im Abendlicht">
+      <p>Neubau MFH «Casa del Vino» (2024) | Rorschacherberg SG<span>Neubau von individuellen Eigentumswohnungen</span></p>
+    </a>
+  </article>
   <article id="object-p015" class="npcontainer">
     <a href="projekt-neubau-mehrfamilienhaus-buehrer-disentis-gr">
       <div id="p015" class="viewport"></div>

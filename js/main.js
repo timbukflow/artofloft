@@ -103,6 +103,44 @@ $(document).ready(function () {
       }
     });
 
+    // verkaufsprojekte //
+
+    var $vkOverlay = $('#verkaufsprojekte');
+    var $vkTeaser = $('.vkteaser');
+
+    function vkOpen() {
+      $vkOverlay.removeAttr('hidden').hide().fadeIn(700);
+      $('html').addClass('vkopen');
+      $vkTeaser.attr('aria-expanded', 'true');
+      $vkOverlay.find('.vkclose').trigger('focus');
+    }
+
+    function vkClose() {
+      $vkOverlay.fadeOut(500, function() {
+        $vkOverlay.attr('hidden', '');
+        $('html').removeClass('vkopen');
+      });
+      $vkTeaser.attr('aria-expanded', 'false').trigger('focus');
+    }
+
+    $vkTeaser.on('click', function(e) {
+      e.preventDefault();
+      vkOpen();
+    });
+
+    $vkOverlay.on('click', function(e) {
+      if (e.target === this || $(e.target).closest('.vkclose').length) {
+        e.preventDefault();
+        vkClose();
+      }
+    });
+
+    $(document).on('keydown', function(e) {
+      if (e.key === 'Escape' && $vkOverlay.is(':visible')) {
+        vkClose();
+      }
+    });
+
     // impressum //
 
     $('.impressum').click(function() {

@@ -13,7 +13,13 @@
     <div class="logo">
       <a href="index"><img src="img/artofloft-logo.svg" alt="Art of Loft Logo" width="220px" height="auto"></a>
     </div>
+    <div class="hero">
     <div id="slideshow">
+      <div style="background-image: url('img/art-of-loft-projekt-neubau-mehrfamilienhaus-casa-del-vino-rorschacherberg-sg-01.jpg');">
+        <a class="gotoproject" href="projekt-neubau-mehrfamilienhaus-casa-del-vino-rorschacherberg-sg">
+          <h1 class="title" >Neubau «Casa del Vino»</h1>
+        </a>
+      </div>
       <div style="background-image: url('img/art-of-loft-projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg-01.jpg');">
         <a class="gotoproject" href="projekt-neubau-mehrfamilienhaus-zuhausen-donzhausen-tg">
           <h1 class="title" >Neubau «Zuhausen»</h1>
@@ -60,11 +66,15 @@
         </a>
       </div>
     </div>
+    <?php include 'verkaufsprojekte.php'; ?>
+    </div>
     <h1 class="title aoldescription "><span class="since">Art of Loft AG</span>Architektur und Projektmanagement seit 1997 – Die andere Sicht der nachhaltigen Architektur unter Einbezug von Funktion, Reduktion und Ästhetik. </h1>
     <?php include 'footer.php'; ?>
   </div>
   <!--container-background-->
   <div class="background"></div>
+
+  <?php include 'verkaufsprojekte-overlay.php'; ?>
 
   <?php include 'script.php'; ?>
 </body>

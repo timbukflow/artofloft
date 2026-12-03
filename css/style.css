@@ -285,6 +285,118 @@ h1.aoldescription {
 
 
 /*----------------------------------
+verkaufsprojekte
+-----------------------------------*/
+.vkteaser {
+  position: absolute;
+  z-index: 3;
+  left: 40px;
+  top: calc(100vh - 43px); /* Unterkante auf Grundlinie des Slider-Titels */
+  transform: translateY(-100%);
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 14px 14px;
+  background-color: #202020;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+.vkteaser .vkthumbs {
+  display: flex;
+  gap: 8px;
+}
+.vkteaser .vkthumbs picture { display: block; overflow: hidden; }
+.vkteaser .vkthumbs img {
+  display: block;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(.2,0,.4,1);
+}
+.vkteaser .vkmain {
+  display: block;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: 1px;
+}
+.vkteaser:hover .vkthumbs img { transform: scale(1.12); }
+/* Fokusrahmen nur bei Tastaturbedienung, nicht nach Mausklick */
+.vkteaser:focus,
+.vkclose:focus,
+.vkitem:focus { outline: none; }
+.vkteaser:focus-visible,
+.vkclose:focus-visible,
+.vkitem:focus-visible { outline: 2px solid #B3A280; outline-offset: 4px; }
+
+.vkoverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: none;
+  overflow-y: auto;
+  background-color: #202020;
+}
+.vkoverlay[hidden] { display: none !important; }
+.vkinner { padding: 150px 100px 100px; }
+.vkinner h3.title { margin: 0 0 60px; }
+
+.vkgrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+.vkitem { display: block; }
+.vkitem img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  margin-bottom: 20px;
+  filter: grayscale(100%);
+  transition: all 1s cubic-bezier(.2,0,.4,1);
+}
+.vkitem:hover img,
+.vkitem:focus img { filter: grayscale(0%); }
+.vkitem .vkname {
+  color: #fff;
+  margin: 0 0 6px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: 1px;
+}
+.vkitem .vkmeta { color: #fff; }
+.vkitem .vkdesc { color: #828282; }
+.vkitem .vklink { color: #B3A280; padding-top: 14px; }
+
+.vkclose {
+  position: fixed;
+  top: 40px;
+  right: 40px;
+  width: 55px;
+  height: 55px;
+  z-index: 21;
+  transition: opacity 0.3s;
+}
+.vkclose:hover { opacity: 0.5; }
+.vkclose span {
+  position: absolute;
+  top: 25px;
+  left: 5px;
+  width: 45px;
+  height: 5px;
+  background-color: #fff;
+  transform: rotate(45deg);
+}
+.vkclose span:nth-child(2) { transform: rotate(-45deg); }
+html.vkopen, html.vkopen body { overflow: hidden; }
+@media (hover: none) {
+  .vkitem img { filter: grayscale(0%); }
+}
+
+
+/*----------------------------------
 projekt site
 -----------------------------------*/
 
@@ -350,6 +462,9 @@ projekt site
 .projektimg.fullmiddle {
   margin: 50px 100px;
   width: calc(100% - 200px);
+}
+.projektimg figcaption {
+  margin-top: 10px;
 }
 
 
@@ -486,12 +601,25 @@ responsive design
   .social-nav { position: static; padding-top: 30px; }
   .npcontainer { margin-bottom: 75px; }
   .viewport { bottom: 50px; }
-  h1,h2, h3, p, a,li { font-size: 15px; }
+  h1,h2, h3, p, a, li, figcaption { font-size: 15px; }
   ul {margin-right: 30px;}
   h1.title, button { font-size: 38px; }
   #slideshow div h1 { margin: 30px 30px; right: 0; }
   header h1, header p { padding-right: 30px; }
   h1.aoldescription {margin: 30px; font-size: 24px;}
+  /*verkaufsprojekte*/
+  /* mobile: Slider + Verkaufs-Teaser füllen zusammen genau einen Bildschirm */
+  .hero { display: flex; flex-direction: column; height: 100vh; height: 100svh; }
+  .hero #slideshow { flex: 1; min-height: 0; height: auto; }
+  #slideshow div, .gotoproject { height: 100%; }
+  .vkteaser { position: relative; left: auto; top: auto; transform: none; margin: 0; padding: 15px 15px 30px; box-shadow: none; }
+  .vkteaser .vkthumbs picture { flex: 1; }
+  .vkteaser .vkmain { text-align: right; padding-right: 15px; } /* rechte Kante = Slider-Titel (30px) */
+  .vkteaser .vkthumbs img { width: 100%; height: auto; aspect-ratio: 1 / 1; }
+  .vkinner h3.title { font-size: 32px; margin-bottom: 40px; }
+  .vkitem .vkname { font-size: 26px; }
+  .vkinner { padding: 120px 30px 60px; }
+  .vkgrid { grid-template-columns: 1fr; gap: 40px; }
   /*projekte*/
   .description { width: 70%; margin: 170px 0px 30px 0px; padding-right: 30px;}
   .description.ppp {width: 75%; margin: 10%;}
@@ -509,6 +637,12 @@ responsive design
   .logo { left: 20px; top: 20px; width: 150px; }
   .navicon { right: 20px; }
   .social { right: 20px; }
+  .vkteaser { padding: 10px 10px 22px; gap: 12px; }
+  .vkteaser .vkmain { padding-right: 20px; }
+  .vkteaser .vkthumbs { gap: 6px; }
+  .vkteaser .vkmain { font-size: 20px; }
+  .vkinner { padding: 110px 20px 50px; }
+  .vkclose { top: 20px; right: 20px; }
   button:hover {opacity: 1;}
 
   /*projekte*/
